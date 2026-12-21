@@ -2,7 +2,7 @@
   "use strict";
 
   var WHATSAPP_NUMBER = "2290190919109";
-  var ADMISSIONS_EMAIL = "info@excellenttutors.com";
+  var ADMISSIONS_EMAIL = "info@ethomeschool.com";
 
   /* ---------- Sticky header state ---------- */
   var header = document.querySelector(".site-header");

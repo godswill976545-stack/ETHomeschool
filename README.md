@@ -70,8 +70,8 @@ You can also simply double-click `index.html`, although a local server is recomm
 - **Name:** Excellent Tutors Homeschool (ETHomeschool)
 - **Location:** Back of Résidence Céline Hôtel, Fidjrossè Plage, Cotonou, Republic of Benin
 - **Phone / WhatsApp:** +229 01 90 91 91 09
-- **Email:** info@excellenttutors.com
-- **Director email:** director@excellenttutors.com
+- **Email:** info@ethomeschool.com
+- **Director email:** director@ethomeschool.com
 - **Accreditation:** Accredited by New Brunswick Virtual Learning Centre, Canada
 - **Memberships:** Canadian Virtual School (Ontario, Canada); University of Nebraska High School (Lincoln, Nebraska, USA)
 
@@ -82,8 +82,8 @@ Search and replace across all `.html` files:
 - `+2290190919109` — `tel:` links
 - `2290190919109` — WhatsApp links
 - `+229 01 90 91 91 09` — visible phone number
-- `info@excellenttutors.com` — main email
-- `director@excellenttutors.com` — director email
+- `info@ethomeschool.com` — main email
+- `director@ethomeschool.com` — director email
 
 In `js/main.js`, update `WHATSAPP_NUMBER` and `ADMISSIONS_EMAIL` at the top if either changes.
 
@@ -107,7 +107,7 @@ Both the Admissions and Contact forms are static-friendly:
 
 1. JavaScript validates the fields and shows inline errors.
 2. **Send via WhatsApp** opens WhatsApp with a formatted message ready to send to `+229 01 90 91 91 09`.
-3. **Send by email instead** opens the visitor's email app with the message addressed to `info@excellenttutors.com`.
+3. **Send by email instead** opens the visitor's email app with the message addressed to `info@ethomeschool.com`.
 4. Visiting `admissions.html?program=tutoring` (or `homeschooling`, `exam-prep`, `study-skills`) pre-selects that program in the form. The program page buttons use this.
 
 No enquiry data is stored on the website. To collect submissions in a dashboard or inbox instead, connect a service such as Formspree, Getform, Basin or Netlify Forms and replace the `data-enquiry-form` submit logic in `js/main.js`.
@@ -160,13 +160,11 @@ These marks remain the property of their respective institutions and are used he
 
 ---
 
-## Domain suggestion
+## Domain
 
-- Your email already uses **excellenttutors.com**, so the simplest choice is to launch at `https://excellenttutors.com` and point it to this site.
-- For the short brand name, **ethomeschool.com** is a strong, memorable alternative. If you register it, redirect it to the main domain (or move the site there and update the canonical URLs).
-- Other options: `ethomeschool.bj`, `excellenttutors.bj`, `excellenttutorshomeschool.com`.
-
-Canonical URLs and the sitemap currently assume `https://excellenttutors.com/`.
+- Your email now uses **ethomeschool.com**, so launching the site at `https://ethomeschool.com` is the natural choice.
+- Canonical URLs, Open Graph tags, JSON-LD, `sitemap.xml` and `robots.txt` still use `https://excellenttutors.com/`. Update them to `https://ethomeschool.com/` when you publish on that domain.
+- If you keep both domains, redirect `excellenttutors.com` to `ethomeschool.com`.
 
 ---
 
@@ -180,5 +178,6 @@ Any static host works because there is no build step:
 - **cPanel / shared hosting:** upload the contents to `public_html`.
 
 After publishing, test the WhatsApp button, both forms, the map embed and every page on a real phone.
-#   E T H o m e s c h o o l  
+#   E T H o m e s c h o o l 
+ 
  
