@@ -231,7 +231,7 @@
     var lines = [
       "Hello Excellent Tutors Homeschool,",
       "",
-      "I would like to book a free introductory assessment.",
+      "I would like to book a free consultation.",
       "",
       "Parent / guardian: " + name,
       "Student's level: " + level,
@@ -322,7 +322,7 @@
         var message = prepare();
         if (!message) return;
 
-        var subject = "Free introductory assessment enquiry";
+        var subject = "Free consultation enquiry";
         var mailUrl =
           "mailto:" +
           ADMISSIONS_EMAIL +

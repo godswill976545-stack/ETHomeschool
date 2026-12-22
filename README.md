@@ -10,10 +10,10 @@ Built as a fast, dependency-free static site: plain HTML, CSS and JavaScript. No
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home: hero, accreditation strip, why we exist, programs overview, the ET difference, promise and process, primary/secondary pathways, final call to action |
-| `programs.html` | Four program details, subjects, exams, and learning locations (center, home, online) |
-| `about.html` | Story, mission and vision, values, teaching approach, accreditation and memberships, commitment to parents |
-| `admissions.html` | Five-step admissions journey, "is it the right fit?", FAQ accordion, and enquiry form |
+| `index.html` | Home: hero, accreditation strip, K-12 highlights, why we exist, programs overview, the ET difference, promise and process, primary/secondary pathways, final call to action |
+| `programs.html` | Accredited K-12 overview, four program details, activities and clubs, subjects, exams, and learning locations (center, home, online) |
+| `about.html` | Story, mission and vision, values, teaching approach, accreditation and memberships, commitment to parents, school leadership and ownership |
+| `admissions.html` | Admissions journey (get in touch, free trial, apply, welcome pack), full-time/part-time options, year groups, fees and payment plans, "is it the right fit?", FAQ accordion, and enquiry form |
 | `contact.html` | Contact cards, enquiry form, OpenStreetMap location map, and "what happens next" |
 | `404.html` | Custom not-found page |
 | `robots.txt`, `sitemap.xml` | Basic search-engine files |
@@ -67,13 +67,19 @@ You can also simply double-click `index.html`, although a local server is recomm
 
 ## Key business details used
 
-- **Name:** Excellent Tutors Homeschool (ETHomeschool)
-- **Location:** Back of Résidence Céline Hôtel, Fidjrossè Plage, Cotonou, Republic of Benin
+- **Name:** Excellent Tutors Homeschool School (ETHomeschool)
+- **Proprietor:** Dr. Owokade Olusegun
+- **Affiliation:** An affiliate of America Benin Educational Services — an independent, private online/on-site school
+- **Ownership:** Owned by America Benin Educational Services, Cotonou Registered Company IFU: 1201501776302
+- **Location:** C/1809, Fidjrosse Plage, Behind Residence Hotel Celine, Fidjrosse, Cotonou, Republic of Benin
 - **Phone / WhatsApp:** +229 01 90 91 91 09
 - **Email:** info@ethomeschool.com
 - **Director email:** director@ethomeschool.com
 - **Accreditation:** Accredited by New Brunswick Virtual Learning Centre, Canada
 - **Memberships:** Canadian Virtual School (Ontario, Canada); University of Nebraska High School (Lincoln, Nebraska, USA)
+- **Programs:** Accredited K-12 online, on-site and hybrid school; live teaching + self-paced program; USA/Canada-accredited diploma and transcripts; qualified teachers with American and Canadian curriculum; Personal Learning Support Specialist (LSS); College Guidance and Advisory Council; social clubs and extracurricular activities
+- **Year groups:** Primary Year 1–5; Secondary Year 6–8, Year 9–10, Year 11–12
+- **Fees (2026/2027):** Available on request; exclusive of VAT (where VAT applies, the cost is absorbed by the school). Payment plans: upfront; 40% deposit + 3 equal instalments (2% surcharge, received 3 days before term starts); 40% deposit + up to 7 monthly instalments (3% surcharge); 40% deposit + up to 10 monthly instalments (8% surcharge)
 
 ### Where to edit contact details
 
@@ -108,7 +114,7 @@ Both the Admissions and Contact forms are static-friendly:
 1. JavaScript validates the fields and shows inline errors.
 2. **Send via WhatsApp** opens WhatsApp with a formatted message ready to send to `+229 01 90 91 91 09`.
 3. **Send by email instead** opens the visitor's email app with the message addressed to `info@ethomeschool.com`.
-4. Visiting `admissions.html?program=tutoring` (or `homeschooling`, `exam-prep`, `study-skills`) pre-selects that program in the form. The program page buttons use this.
+4. Visiting `admissions.html?program=tutoring` (or `k12`, `homeschooling`, `exam-prep`, `study-skills`, `activities`) pre-selects that program in the form.
 
 No enquiry data is stored on the website. To collect submissions in a dashboard or inbox instead, connect a service such as Formspree, Getform, Basin or Netlify Forms and replace the `data-enquiry-form` submit logic in `js/main.js`.
 
@@ -154,7 +160,9 @@ These marks remain the property of their respective institutions and are used he
 - [ ] Confirm all advertised exams and subjects (IGCSE, AS/A-Level, SAT, AP, TOEFL, IELTS, WAEC, NECO, etc.) are currently offered.
 - [ ] Verify the phone/WhatsApp number and both email addresses.
 - [ ] Replace stock photography with real center photos (with consent).
-- [ ] Consider adding confirmed details parents often ask for: age/grade range, class sizes, opening hours, term dates and fees.
+- [ ] Add actual fee amounts for 2026/2027 once confirmed (the fees section currently states prices are available on request).
+- [ ] Add confirmed schedules, age groups and registration details for sports/clubs activities.
+- [ ] Consider adding confirmed class sizes, opening hours and term dates.
 - [ ] Update `https://excellenttutors.com/` in canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` if you use a different domain.
 - [ ] Submit `sitemap.xml` in Google Search Console after launch.
 
